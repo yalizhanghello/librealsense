@@ -38,6 +38,7 @@ namespace librealsense
         enum d500_xu_id : uint8_t // Note: some values may differ from the D400-family depth_xu selectors in ds-private.h.
         {
             DETECTION_DISTANCE    = 0x01,  // Enable FW depth-derived distance for detections
+            DUAL_RGB_RECTIFICATION = 0x0E,  // Stereo RGB only. D400 uses this for LED power.
             ALIGN_DEPTH           = 0x10,  // Enable depth-to-RGB alignment for OD distance; must be sent before depth streaming starts
             DUAL_RGB_MODE         = 0x12,  // FW spec: csEU_CONTROL_ADVANCED_DEVICE_MODE. Prototype-only uint8 SET: 0 = 3C, 1 = 2C, 2 = 3C_3RGB. Applied at boot after reset.
             PVT_TEMPERATURE       = 0x15,
